@@ -1,3 +1,3 @@
 # firstrepo
 This is my first project
-Author : Anand 
+Author : Anand Deshpande
